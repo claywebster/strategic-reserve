@@ -1,8 +1,8 @@
 {
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-10",
   "unit": "million barrels",
-  "current": 270.5,
-  "latestDropM": 3,
+  "current": 267.1,
+  "latestDropM": 3.4,
   "lowestSince": "July 1983",
   "peak": {
     "year": 2010,
@@ -93,7 +93,7 @@
     },
     {
       "year": 2026,
-      "barrels": 270.5
+      "barrels": 267.1
     }
   ],
   "events": [
